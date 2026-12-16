@@ -1,0 +1,25 @@
+# Déclaration du cours, en deux sections. Vérifiée à chaque push qui la modifie
+# (workflow « Vérifier »).
+#
+# - course : ce que vise le cours. Recopiée à chaque version dans sa partie
+#   pédagogique, le dépôt privé <ce-dépôt>-Peda, où elle sert à produire
+#   RNCP.yaml et le syllabus.
+# - credits : qui signe le cours, et avec quels comptes GitHub.
+course:
+  name: "AI-Act"
+  RNCP:     ## titres visés : l'atelier est transverse aux cursus Diginamic
+    - RNCP37873  ## CDA : Concepteur développeur d'applications
+    - RNCP37674  ## DWWM : Développeur web et web mobile
+    - RNCP40573  ## EISI : Expert en informatique et systèmes d'information
+    - RNCP41879  ## AMOA : Consultant en assistance à maîtrise d'ouvrage informatique
+  RNCPBloc: []
+  timing: 0.5 ## demi-journée, soit 3 h 30 pause comprise
+  location: "mixte"
+  supervision: "formateur"
+
+credits:
+  authors: ## signataires du cours, dans l'ordre où ils doivent apparaître
+    - name: Jean-François Vial
+      github: ## comptes GitHub avec lesquels il commite, pour reconnaître ses commits
+        - JeffDiginamic
+        - j33f
