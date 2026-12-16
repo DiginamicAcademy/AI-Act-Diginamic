@@ -1,4 +1,4 @@
-[Sommaire](Readme.md)
+[← Chapitre précédent](C-mentions-et-avertissements.md) · [Sommaire](Readme.md)
 
 # Annexe D - Sources et veille
 
@@ -43,4 +43,4 @@ Les dates d'application se lisent à l'article 113 du règlement (UE) 2024/1689,
 
 ---
 
-[Sommaire](Readme.md)
+[← Chapitre précédent](C-mentions-et-avertissements.md) · [Sommaire](Readme.md)

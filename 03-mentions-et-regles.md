@@ -1,4 +1,4 @@
-[← Chapitre précédent](02-nos-usages-a-la-grille.md) · [Sommaire](Readme.md)
+[← Chapitre précédent](02-nos-usages-a-la-grille.md) · [Sommaire](Readme.md) · [Chapitre suivant →](A-glossaire.md)
 
 # Mentions, avertissements, règles
 
@@ -99,4 +99,4 @@ Le compte rendu est la trace de l'action de sensibilisation au titre de l'articl
 
 ---
 
-[← Chapitre précédent](02-nos-usages-a-la-grille.md) · [Sommaire](Readme.md)
+[← Chapitre précédent](02-nos-usages-a-la-grille.md) · [Sommaire](Readme.md) · [Chapitre suivant →](A-glossaire.md)

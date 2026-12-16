@@ -1,4 +1,4 @@
-[Sommaire](Readme.md)
+[← Chapitre précédent](03-mentions-et-regles.md) · [Sommaire](Readme.md) · [Chapitre suivant →](B-grille-et-registre.md)
 
 # Annexe A - Glossaire
 
@@ -36,4 +36,4 @@ Les termes sont définis tels que le règlement (UE) 2024/1689 les emploie, avec
 
 ---
 
-[Sommaire](Readme.md)
+[← Chapitre précédent](03-mentions-et-regles.md) · [Sommaire](Readme.md) · [Chapitre suivant →](B-grille-et-registre.md)

@@ -1,4 +1,4 @@
-[Sommaire](Readme.md)
+[← Chapitre précédent](A-glossaire.md) · [Sommaire](Readme.md) · [Chapitre suivant →](C-mentions-et-avertissements.md)
 
 # Annexe B - La grille, le registre et les neuf cas
 
@@ -80,4 +80,4 @@ Une ligne par usage. Recommandé, non exigé - mais c'est ce qui rend la suite t
 
 ---
 
-[Sommaire](Readme.md)
+[← Chapitre précédent](A-glossaire.md) · [Sommaire](Readme.md) · [Chapitre suivant →](C-mentions-et-avertissements.md)

@@ -1,4 +1,4 @@
-[Sommaire](Readme.md)
+[← Chapitre précédent](B-grille-et-registre.md) · [Sommaire](Readme.md) · [Chapitre suivant →](D-sources.md)
 
 # Annexe C - Mentions, avertissements, charte
 
@@ -85,4 +85,4 @@ Dix articles à trancher en séance - on garde, on durcit ou on retire.
 
 ---
 
-[Sommaire](Readme.md)
+[← Chapitre précédent](B-grille-et-registre.md) · [Sommaire](Readme.md) · [Chapitre suivant →](D-sources.md)
