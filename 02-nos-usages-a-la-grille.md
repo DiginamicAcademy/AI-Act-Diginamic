@@ -1,4 +1,4 @@
-[← Chapitre précédent](10-ce-qu-est-l-ai-act.md) · [Sommaire](Readme.md) · [Chapitre suivant →](30-mentions-et-regles.md)
+[← Chapitre précédent](01-ce-qu-est-l-ai-act.md) · [Sommaire](Readme.md) · [Chapitre suivant →](03-mentions-et-regles.md)
 
 # Nos usages passés à la grille
 
@@ -277,4 +277,4 @@ Ce que nous lui demandons relève de la règle pédagogique, pas de la loi :
 
 ---
 
-[← Chapitre précédent](10-ce-qu-est-l-ai-act.md) · [Sommaire](Readme.md) · [Chapitre suivant →](30-mentions-et-regles.md)
+[← Chapitre précédent](01-ce-qu-est-l-ai-act.md) · [Sommaire](Readme.md) · [Chapitre suivant →](03-mentions-et-regles.md)

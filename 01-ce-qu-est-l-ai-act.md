@@ -1,4 +1,4 @@
-[Sommaire](Readme.md) · [Chapitre suivant →](20-nos-usages-a-la-grille.md)
+[Sommaire](Readme.md) · [Chapitre suivant →](02-nos-usages-a-la-grille.md)
 
 # Ce qu'est l'AI Act, en bref
 
@@ -101,4 +101,4 @@ L'article 99 s'applique depuis le 2 août 2025. Les premières mises en demeure 
 
 ---
 
-[Sommaire](Readme.md) · [Chapitre suivant →](20-nos-usages-a-la-grille.md)
+[Sommaire](Readme.md) · [Chapitre suivant →](02-nos-usages-a-la-grille.md)

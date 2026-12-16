@@ -35,9 +35,9 @@ L'atelier prend nos cinq familles d'usage - communication, contenus de cours, do
 
 | # | Chapitre | Durée | Ce qu'on y fait |
 |---|---|---|---|
-| [10](10-ce-qu-est-l-ai-act.md) | Ce qu'est l'AI Act, en bref | 25 min | ce qu'il régit, les quatre paliers, les deux rôles, les dates, les risques légaux |
-| [20](20-nos-usages-a-la-grille.md) | Nos usages passés à la grille | 1 h 35 | les cinq familles d'usage : rôle, obligatoire, recommandé, libre |
-| [30](30-mentions-et-regles.md) | Mentions, avertissements, règles | 1 h 15 | ce qu'on affiche, ce qu'on dit aux apprenants, ce qu'on s'interdit |
+| [01](01-ce-qu-est-l-ai-act.md) | Ce qu'est l'AI Act, en bref | 25 min | ce qu'il régit, les quatre paliers, les deux rôles, les dates, les risques légaux |
+| [02](02-nos-usages-a-la-grille.md) | Nos usages passés à la grille | 1 h 35 | les cinq familles d'usage : rôle, obligatoire, recommandé, libre |
+| [03](03-mentions-et-regles.md) | Mentions, avertissements, règles | 1 h 15 | ce qu'on affiche, ce qu'on dit aux apprenants, ce qu'on s'interdit |
 
 **Annexes :**
 
